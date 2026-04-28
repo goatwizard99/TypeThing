@@ -1,0 +1,12 @@
+{
+  "name": "typething-viewmodel-example",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "tsc",
+    "start": "python3 -m http.server 8080"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3"
+  }
+}
