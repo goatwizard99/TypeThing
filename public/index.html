@@ -3,19 +3,34 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Page 1 ViewModel</title>
+    <title>TypeScript Views + ViewModels</title>
+    <style>
+      body { margin: 0; font-family: Arial, sans-serif; }
+      .layout { display: flex; min-height: 100vh; }
+      nav { width: 220px; background: #1f2937; color: #fff; padding: 20px; }
+      nav h1 { font-size: 18px; margin-top: 0; }
+      nav a { display: block; color: #d1d5db; text-decoration: none; padding: 8px; border-radius: 4px; margin-bottom: 6px; }
+      nav a.active, nav a:hover { background: #374151; color: #fff; }
+      main { flex: 1; padding: 24px; background: #f9fafb; }
+      #appContainer { margin-top: 12px; background: #fff; padding: 16px; border-radius: 8px; border: 1px solid #e5e7eb; }
+    </style>
   </head>
   <body>
-    <h1>Page 1 ViewModel</h1>
+    <div class="layout">
+      <nav>
+        <h1>Learning Nav</h1>
+        <a href="#" data-route="page-1">Page 1</a>
+        <a href="#" data-route="page-2">Page 2</a>
+        <a href="#" data-route="page-3">Page 3</a>
+        <a href="#" data-route="page-4">Page 4</a>
+        <a href="#" data-route="page-5">Page 5</a>
+      </nav>
+      <main>
+        <h1 id="pageTitle">Page</h1>
+        <div id="appContainer"></div>
+      </main>
+    </div>
 
-    <p>Latest value sent from Page 2: <strong id="latestReply">(loading)</strong></p>
-
-    <label>
-      Message to Page 2
-      <input id="messageToPageTwo" placeholder="Type something" />
-    </label>
-    <button id="sendToPageTwo">Send to Page 2</button>
-
-    <script type="module" src="./js/page-one.js"></script>
+    <script type="module" src="./js/main.js"></script>
   </body>
 </html>
